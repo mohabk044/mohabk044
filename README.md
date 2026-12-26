@@ -1,4 +1,4 @@
-<img src="./banner.svg" width="100%" alt="Mohab Khaled. Software Engineer at Dakahlia Group: backend, data integration and BI. Cairo, Egypt">
+<img src="./banner.svg" width="100%" alt="Mohab Khaled. Software Engineer at Dakahlia Group: full-stack development, data integration and BI. Cairo, Egypt">
 
 <p align="center">
 <a href="https://www.linkedin.com/in/mohabkhaled97/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMmRkNGJmIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSI1IiBjeT0iMTIiIHI9IjMiLz48Y2lyY2xlIGN4PSIxOSIgY3k9IjUiIHI9IjMiLz48Y2lyY2xlIGN4PSIxOSIgY3k9IjE5IiByPSIzIi8%2BPHBhdGggZD0iTTggMTFsOC01TTggMTNsOCA1Ii8%2BPC9zdmc%2B&logoColor=2dd4bf"></a>
@@ -8,20 +8,32 @@
 
 ## About
 
-I'm a **Software Engineer at Dakahlia Group** in Cairo. I design, build and maintain web and mobile applications and the backend services behind them, from planning and architecture through deployment and production support.
+I'm a **Software Engineer at Dakahlia Group** in Cairo. I work full stack: I design, build and maintain web and mobile applications, from the user interface to the backend services behind it, and from planning and architecture through deployment and production support.
 
 I also work on the data side of the same business: integrating Oracle JD Edwards EnterpriseOne with Daftra ERP, building ETL pipelines in Python and SQL, and developing Tableau dashboards. That means I can take a feature from the source system to the screen where people use it.
 
-My backend work is in Laravel and ASP.NET Core, and I hold a Business Information Systems degree with a 4.00 GPA.
+On the frontend I work with Angular, Vue and React, and on the backend with Laravel and ASP.NET Core. I hold a Business Information Systems degree with a 4.00 GPA.
 
 ## Current focus
 
-- **Software engineering:** scalable web and mobile applications, secure backend services and third-party API integrations
+- **Frontend:** web interfaces with Angular, Vue and React
+- **Backend:** secure services, REST APIs and third-party integrations with Laravel and ASP.NET Core
 - **Architecture and quality:** system and feature design, code reviews, performance and reliability
 - **ERP integration:** moving sales, purchasing, inventory, returns and master data between JD Edwards, Daftra and other enterprise systems
 - **Data and BI:** ETL with Python, SQL, webhooks and RabbitMQ, feeding data models and Tableau dashboards
 
 ## Technical skills
+
+**Frontend**
+
+<p>
+<img alt="Angular" src="https://img.shields.io/badge/Angular-161b22?style=flat-square&logo=angular&logoColor=2dd4bf">
+<img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-161b22?style=flat-square&logo=vuedotjs&logoColor=2dd4bf">
+<img alt="React" src="https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=2dd4bf">
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=2dd4bf">
+<img alt="HTML" src="https://img.shields.io/badge/HTML-161b22?style=flat-square&logo=html5&logoColor=2dd4bf">
+<img alt="CSS" src="https://img.shields.io/badge/CSS-161b22?style=flat-square&logo=css&logoColor=2dd4bf">
+</p>
 
 **Programming &amp; Backend**
 
@@ -108,7 +120,7 @@ A small console application that models a store checkout. It handles expirable a
 
 **Software Engineer** · Jul 2026 – Present
 
-- Design, develop and maintain scalable web and mobile applications
+- Design, develop and maintain scalable web and mobile applications across frontend and backend
 - Build secure, high-performance backend services and integrate third-party APIs
 - Contribute to system architecture and feature design, and take part in code reviews
 - Improve application performance and reliability, and resolve production issues
@@ -152,4 +164,4 @@ A small console application that models a store checkout. It handles expirable a
 
 ## Contact
 
-Open to conversations about software engineering, ERP integration and data engineering. Reach me on [LinkedIn](https://www.linkedin.com/in/mohabkhaled97/) or at [mohabk044@gmail.com](mailto:mohabk044@gmail.com).
+Open to conversations about full-stack development, ERP integration and data engineering. Reach me on [LinkedIn](https://www.linkedin.com/in/mohabkhaled97/) or at [mohabk044@gmail.com](mailto:mohabk044@gmail.com).
