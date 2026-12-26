@@ -1,4 +1,4 @@
-<img src="./banner.svg" width="100%" alt="Mohab Khaled. Data Integration Engineer, BI and Backend Developer at Dakahlia Group, Cairo, Egypt">
+<img src="./banner.svg" width="100%" alt="Mohab Khaled. Software Engineer at Dakahlia Group: backend, data integration and BI. Cairo, Egypt">
 
 <p align="center">
 <a href="https://www.linkedin.com/in/mohabkhaled97/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMmRkNGJmIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSI1IiBjeT0iMTIiIHI9IjMiLz48Y2lyY2xlIGN4PSIxOSIgY3k9IjUiIHI9IjMiLz48Y2lyY2xlIGN4PSIxOSIgY3k9IjE5IiByPSIzIi8%2BPHBhdGggZD0iTTggMTFsOC01TTggMTNsOCA1Ii8%2BPC9zdmc%2B&logoColor=2dd4bf"></a>
@@ -8,16 +8,18 @@
 
 ## About
 
-I connect enterprise systems and turn their data into something people can use. At **Dakahlia Group** in Cairo, I integrate Oracle JD Edwards EnterpriseOne with Daftra ERP, build ETL pipelines in Python and SQL, and develop the Tableau dashboards that sit on top of that data.
+I'm a **Software Engineer at Dakahlia Group** in Cairo. I design, build and maintain web and mobile applications and the backend services behind them, from planning and architecture through deployment and production support.
+
+I also work on the data side of the same business: integrating Oracle JD Edwards EnterpriseOne with Daftra ERP, building ETL pipelines in Python and SQL, and developing Tableau dashboards. That means I can take a feature from the source system to the screen where people use it.
 
 My backend work is in Laravel and ASP.NET Core, and I hold a Business Information Systems degree with a 4.00 GPA.
 
 ## Current focus
 
+- **Software engineering:** scalable web and mobile applications, secure backend services and third-party API integrations
+- **Architecture and quality:** system and feature design, code reviews, performance and reliability
 - **ERP integration:** moving sales, purchasing, inventory, returns and master data between JD Edwards, Daftra and other enterprise systems
-- **Data pipelines:** ETL in Python and SQL, with REST APIs, webhooks and RabbitMQ for event-driven synchronization
-- **Business intelligence:** data models, warehouses and Tableau dashboards on Oracle and SQL Server
-- **Backend development:** services and business applications with third-party API integrations
+- **Data and BI:** ETL with Python, SQL, webhooks and RabbitMQ, feeding data models and Tableau dashboards
 
 ## Technical skills
 
@@ -102,11 +104,30 @@ A small console application that models a store checkout. It handles expirable a
 
 ## Experience
 
+### Dakahlia Group
+
+**Software Engineer** · Jul 2026 – Present
+
+- Design, develop and maintain scalable web and mobile applications
+- Build secure, high-performance backend services and integrate third-party APIs
+- Contribute to system architecture and feature design, and take part in code reviews
+- Improve application performance and reliability, and resolve production issues
+- Support deployment, monitoring and maintenance, working with product, design and QA in an Agile team
+
+**Data Integration Engineer** · Mar 2026 – Present
+
+- Build integrations between JD Edwards, Daftra ERP and other enterprise systems
+- Develop ETL pipelines in Python and SQL, with RabbitMQ and webhooks for real-time synchronization
+
+**Business Intelligence Developer** · Oct 2025 – Present
+
+- Develop Tableau and Power BI dashboards on data from Oracle and SQL Server
+- Design data models and warehouses for consistent KPIs and faster reporting
+
+### Earlier experience
+
 | Role | Organization | Period |
 |:--|:--|:--|
-| **Software Engineer** | Dakahlia Group | Jul 2026 – Present |
-| **Data Integration Engineer** | Dakahlia Group | Mar 2026 – Present |
-| **Business Intelligence Developer** | Dakahlia Group | Oct 2025 – Present |
 | **Laravel Developer** (freelance) | trendtech.sd | Jul 2025 – Sep 2025 |
 | **Data Analyst** (remote) | Clearance.ae | Sep 2024 – 2025 |
 | **Web Development Intern** | Digital Egypt Pioneers Initiative | 2024 |
@@ -131,4 +152,4 @@ A small console application that models a store checkout. It handles expirable a
 
 ## Contact
 
-Open to conversations about ERP integration, data engineering and backend development. Reach me on [LinkedIn](https://www.linkedin.com/in/mohabkhaled97/) or at [mohabk044@gmail.com](mailto:mohabk044@gmail.com).
+Open to conversations about software engineering, ERP integration and data engineering. Reach me on [LinkedIn](https://www.linkedin.com/in/mohabkhaled97/) or at [mohabk044@gmail.com](mailto:mohabk044@gmail.com).
