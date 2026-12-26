@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
 <title id="t">Mohab Khaled</title>
-<desc id="d">Data Integration Engineer, BI Developer and Backend Developer. Data flows from ERP systems through APIs and ETL into a warehouse and dashboards.</desc>
+<desc id="d">Software Engineer working across backend, data integration and BI. ERP systems and APIs connect through a backend to applications and BI.</desc>
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#10212b"/></linearGradient>
 <linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#58a6ff"/></linearGradient>
@@ -11,20 +11,20 @@
 <rect x="1" y="1" width="1198" height="338" rx="17" fill="none" stroke="#30363d" stroke-width="2"/>
 <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">
 <text x="64" y="126" font-size="78" font-weight="700" fill="#f0f6fc" letter-spacing="-1.5">Mohab Khaled</text>
-<text x="66" y="188" font-size="34" font-weight="600" fill="#2dd4bf">Data Integration Engineer</text>
-<text x="66" y="234" font-size="34" font-weight="600" fill="#58a6ff">BI &amp; Backend Developer</text>
+<text x="66" y="188" font-size="42" font-weight="700" fill="#2dd4bf">Software Engineer</text>
+<text x="66" y="236" font-size="30" font-weight="600" fill="#58a6ff">Backend · Data Integration · BI</text>
 <text x="66" y="286" font-size="25" fill="#9da7b3">Dakahlia Group  ·  Cairo, Egypt</text>
 <g fill="none" stroke="url(#ln)" stroke-width="3">
-<path d="M812 98 C852 98 842 170 880 170"/><path d="M812 242 C852 242 842 170 880 170"/>
-<path d="M980 170 C1018 170 1008 98 1046 98"/><path d="M980 170 C1018 170 1008 242 1046 242"/>
+<path d="M812 98 C852 98 842 170 866 170"/><path d="M812 242 C852 242 842 170 866 170"/>
+<path d="M994 170 C1024 170 1014 98 1046 98"/><path d="M994 170 C1024 170 1014 242 1046 242"/>
 </g>
 <g fill="#161b22" stroke="#3d4650" stroke-width="2">
 <rect x="702" y="66" width="110" height="64" rx="12"/><rect x="702" y="210" width="110" height="64" rx="12"/>
 <rect x="1046" y="66" width="110" height="64" rx="12"/><rect x="1046" y="210" width="110" height="64" rx="12"/>
-<rect x="880" y="130" width="100" height="80" rx="14" stroke="#2dd4bf"/>
+<rect x="866" y="130" width="128" height="80" rx="14" stroke="#2dd4bf"/>
 </g>
 <g font-size="24" font-weight="600" fill="#e6edf3" text-anchor="middle">
 <text x="757" y="106">ERP</text><text x="757" y="250">APIs</text>
-<text x="930" y="179" fill="#2dd4bf">ETL</text>
-<text x="1101" y="106">SQL</text><text x="1101" y="250">BI</text>
+<text x="930" y="179" fill="#2dd4bf">Backend</text>
+<text x="1101" y="106">Apps</text><text x="1101" y="250">BI</text>
 </g></g></svg>
